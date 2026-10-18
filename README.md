@@ -38,7 +38,7 @@ No tracking and no scripts of ours run on your page. Free for any site, commerci
 | Still recognisable | ~30 ft per inch of cap height |
 | Name width | measured per font at cap height via canvas metrics |
 
-These are the rules we apply to real orders in our own shop. US registration numbers follow a separate legal rule: plain block letters, at least 3 in high, contrasting colour — the vessel name and hailing port have no federal size requirement.
+These are the rules we apply to real orders in our own shop. US rules: a USCG-documented vessel must show its name and hailing port in letters at least 4 in high (46 CFR 67.123). State registration numbers follow a separate rule: plain vertical block characters, at least 3 in high, contrasting colour (33 CFR 173.27).
 
 ## Run locally
 

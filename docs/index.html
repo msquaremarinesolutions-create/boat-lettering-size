@@ -268,7 +268,7 @@
       <li><strong>Name width:</strong> measured from the actual letterforms of the font you picked — not an estimate. Script fonts run much wider than condensed ones at the same height.</li>
       <li><strong>Transom fit:</strong> a name should sit within about 70 % of the transom width, so it is framed rather than crammed.</li>
       <li><strong>Readable distance:</strong> about 10 ft per inch of cap height for comfortable reading, 30 ft per inch to still recognise the name.</li>
-      <li><strong>US registration numbers</strong> are a separate rule: plain block letters, at least 3 in high, in a colour that contrasts with the hull. The name and hailing port have no federal size requirement — only documented vessels must display them.</li>
+      <li><strong>US rules:</strong> a USCG-documented vessel must show its name and hailing port in letters at least 4 in high — on a recreational boat both together, on a clearly visible exterior part of the hull (46 CFR 67.123). State registration numbers are a separate rule: plain vertical block characters, at least 3 in high, in a colour that contrasts with the hull (33 CFR 173.27). For boats that are not documented, there is no federal rule for the name.</li>
     </ul>
   </section>
 </main>
@@ -384,7 +384,11 @@
       if (pct < 45) fit = "Plenty of room — only " + Math.round(pct) + "% of the transom.";
       else if (pct <= 70) fit = "Fits comfortably — " + Math.round(pct) + "% of the transom.";
       else if (pct <= 85) fit = "Tight — " + Math.round(pct) + "% of the transom. Consider a smaller height.";
-      else fit = "Too wide — " + Math.round(pct) + "% of the transom. About " + heightStr(h * 0.7 * twFt / widthFt) + " would fit.";
+      else {
+        var fitH = h * 0.7 * twFt / widthFt;
+        fit = "Too wide — " + Math.round(pct) + "% of the transom. About " + heightStr(fitH) + " would fit.";
+        if (fitH < 4) fit += " A USCG-documented vessel needs at least " + (metric ? "10.2 cm" : "4 in") + " — use a shorter name or two lines.";
+      }
     } else {
       fit = "Add your transom width to check the fit.";
     }
