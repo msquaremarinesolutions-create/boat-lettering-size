@@ -441,7 +441,7 @@
   function notes(name, h, widthFt, twFt) {
     var out = "";
     if (font.script && h < 6) {
-      out += '<div class="note"><span>⚠</span><span>Script fonts have hairline strokes. Below about 6 in cap height the thin parts get fragile in 3 mm steel — go taller, or pick a font with even stroke weight.</span></div>';
+      out += '<div class="note"><span>⚠</span><span>Script fonts have hairline strokes. Below about 6 in cap height the thin parts get fragile in 1/8 in (3 mm) steel — go taller, or pick a font with even stroke weight.</span></div>';
     }
     if (twFt && widthFt / twFt > 0.85) {
       out += '<div class="note"><span>⚠</span><span>At this height the name nearly spans the whole transom. Most boats look better with the name at 60–70 % of the width, or split across two lines.</span></div>';
