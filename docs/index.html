@@ -165,6 +165,7 @@
   .method p, .method li { color: var(--ink-soft); font-size: 15.5px; }
   .method ul { padding-left: 20px; }
   .method li { margin: 5px 0; }
+  .method a { color: var(--accent); }
 
   footer {
     border-top: 1px solid var(--line); margin-top: 52px; padding: 22px 20px 30px;
@@ -236,9 +237,9 @@
           <div class="n">Comfortable reading distance — the next slip over.</div>
         </div>
         <div class="stat">
-          <div class="k">Recognisable</div>
+          <div class="k">Recognizable</div>
           <div class="v" id="r-far"></div>
-          <div class="n">Still identifiable across the harbour.</div>
+          <div class="n">Still identifiable across the harbor.</div>
         </div>
       </div>
 
@@ -266,9 +267,9 @@
     <ul>
       <li><strong>Letter height:</strong> roughly one inch of cap height for every five feet of boat length, kept within 3–24 in. Below 3 in a name disappears against the hull; above 24 in it starts to fight the transom.</li>
       <li><strong>Name width:</strong> measured from the actual letterforms of the font you picked — not an estimate. Script fonts run much wider than condensed ones at the same height.</li>
-      <li><strong>Transom fit:</strong> a name should sit within about 70 % of the transom width, so it is framed rather than crammed.</li>
-      <li><strong>Readable distance:</strong> about 10 ft per inch of cap height for comfortable reading, 30 ft per inch to still recognise the name.</li>
-      <li><strong>US rules:</strong> a USCG-documented vessel must show its name and hailing port in letters at least 4 in high — on a recreational boat both together, on a clearly visible exterior part of the hull (46 CFR 67.123). State registration numbers are a separate rule: plain vertical block characters, at least 3 in high, in a colour that contrasts with the hull (33 CFR 173.27). For boats that are not documented, there is no federal rule for the name.</li>
+      <li><strong>Transom fit:</strong> a name should sit within about 70% of the transom width, so it is framed rather than crammed. Planning two lines? See <a href="https://www.msquaremarine.com/pages/boat-name-and-hailing-port">boat name and hailing port together</a>.</li>
+      <li><strong>Readable distance:</strong> about 10 ft per inch of cap height for comfortable reading, 30 ft per inch to still recognize the name.</li>
+      <li><strong>US rules:</strong> a USCG-documented vessel must show its name and hailing port in letters at least 4 in high — on a recreational boat both together, on a clearly visible exterior part of the hull (46 CFR 67.123). State registration numbers are a separate rule: plain vertical block characters, at least 3 in high, in a color that contrasts with the hull (33 CFR 173.27). For boats that are not documented, there is no federal rule for the name. More in our guide to the <a href="https://www.msquaremarine.com/pages/uscg-boat-name-hailing-port-requirements">USCG boat name and hailing port rules</a>.</li>
     </ul>
   </section>
 </main>
@@ -398,7 +399,7 @@
     notes(name, h, widthFt, twFt);
 
     $("cta").innerHTML = "Want “" + escHtml(name) + "” cut in " + heightStr(h) +
-      " 316 stainless steel? → <a href=\"https://www.msquaremarine.com\" target=\"_blank\" rel=\"noopener\">msquaremarine.com</a>";
+      " stainless steel? <a href=\"https://www.msquaremarine.com/pages/boat-lettering?name=" + encodeURIComponent(name) + "\" target=\"_blank\" rel=\"noopener\">Design your lettering</a>";
     $("result").style.display = "block";
     updateEmbed();
   }
